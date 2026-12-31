@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="description" content="Portfolio of Shanmuga Priya S — DevOps Engineer Intern and AWS Certified Cloud Practitioner.">
+<title>Shanmuga Priya S | Cloud & DevOps Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@500&family=Sora:wght@600;700;800&family=Caveat:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b1020;--panel:#121a2e;--panel2:#17223a;--text:#edf2ff;--muted:#aab6d0;--line:#2a3855;--accent:#8b7cff;--accent2:#39c6b0;--blue:#62a8ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 80% 0%,#1d2450 0,transparent 30%),var(--bg);color:var(--text);font:16px/1.65 Inter,Segoe UI,Arial,sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+nav{position:sticky;top:0;z-index:10;background:#0b1020eF;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}nav .wrap{display:flex;align-items:center;justify-content:space-between;min-height:66px;gap:20px}.brand{font-weight:800;letter-spacing:.3px}.brand span{color:var(--accent2)}.navlinks{display:flex;gap:22px;flex-wrap:wrap;color:var(--muted);font-size:.92rem}.navlinks a:hover,.link:hover{color:var(--accent2)}
+.hero{padding:92px 0 74px;display:grid;grid-template-columns:1.4fr .8fr;gap:48px;align-items:center}.eyebrow{color:var(--accent2);font-weight:700;text-transform:uppercase;letter-spacing:2px;font-size:.78rem}.hero h1{font-size:clamp(2.6rem,6vw,4.7rem);line-height:1.08;margin:14px 0}.hero h1 span{color:var(--accent)}.hero p{color:var(--muted);max-width:690px;font-size:1.08rem}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{padding:11px 18px;border-radius:10px;border:1px solid var(--line);font-weight:700}.btn.primary{background:var(--accent);border-color:var(--accent);color:white}.btn:hover{transform:translateY(-2px)}.hero-card{background:linear-gradient(145deg,#202b4a,#121a2e);border:1px solid var(--line);border-radius:22px;padding:28px;box-shadow:0 25px 80px #0005}.hero-card .monogram{width:76px;height:76px;border-radius:20px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:grid;place-items:center;font-size:1.7rem;font-weight:900;margin-bottom:20px}.hero-card h3{margin:0 0 4px}.hero-card p{font-size:.95rem;margin:0}.quick{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}.quick div{padding:12px;background:#ffffff08;border-radius:12px}.quick strong{display:block;color:var(--accent2);font-size:.85rem}.quick span{font-size:.88rem;color:var(--muted)}
+section{padding:64px 0;border-top:1px solid #ffffff0d}.section-head{margin-bottom:28px}.section-head .eyebrow{margin-bottom:4px}.section-head h2{font-size:2rem;margin:0}.section-head p{color:var(--muted);margin:6px 0 0}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.card{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:16px;padding:22px}.card h3{margin:0 0 8px;font-size:1.15rem}.card p{color:var(--muted);margin:0 0 12px}.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:15px}.tag{font-size:.78rem;color:#d7dcf1;background:#ffffff0c;border:1px solid #ffffff12;padding:5px 9px;border-radius:999px}.timeline{border-left:2px solid var(--line);padding-left:24px;margin-left:8px}.timeline .card{position:relative}.timeline .card:before{content:"";position:absolute;left:-32px;top:27px;width:12px;height:12px;border-radius:50%;background:var(--accent2);box-shadow:0 0 0 5px var(--bg)}.meta{color:var(--accent2);font-size:.9rem;font-weight:700}.bullets{padding-left:20px;color:var(--muted);margin:12px 0 0}.bullets li{margin:7px 0}.project{display:flex;flex-direction:column}.project .spacer{flex:1}.project a{color:var(--accent2);font-weight:700}.architecture{margin-top:22px}.architecture img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line);background:#000}.architecture figcaption{color:var(--muted);font-size:.88rem;margin-top:8px}.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.skill h3{color:var(--accent2);font-size:1rem}.skill p{color:var(--muted);margin:0;font-size:.94rem}.cert{display:flex;align-items:center;justify-content:space-between;gap:20px}.cert strong{display:block}.contact-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.contact-item{padding:16px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}.contact-item small{display:block;color:var(--muted)}footer{padding:28px 0;color:var(--muted);text-align:center;border-top:1px solid var(--line);font-size:.9rem}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:65px}.grid,.skills{grid-template-columns:1fr 1fr}.navlinks{gap:12px;font-size:.82rem}}
+@media(max-width:560px){nav .wrap{align-items:flex-start;flex-direction:column;padding:12px 0}.navlinks{padding-bottom:4px}.grid,.skills,.contact-grid{grid-template-columns:1fr}.hero{gap:28px}.cert{align-items:flex-start;flex-direction:column}}
+
+nav{top:env(safe-area-inset-top,0px)}body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:#0b1020;z-index:11}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}.tabs button{font:inherit;font-size:.88rem;color:var(--muted);background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:8px 14px;cursor:pointer}.tabs button:hover{color:var(--text)}.tabs button[aria-selected=true]{background:var(--accent);border-color:var(--accent);color:#fff}.tabs button:focus-visible{outline:2px solid var(--accent2);outline-offset:2px}
+.stage{margin:0;background:#0e1527;border:1px solid var(--line);border-radius:16px;padding:20px}.stage svg{display:block;width:100%;max-width:780px;height:auto;margin:auto}.stage figcaption{color:var(--muted);font-size:.9rem;max-width:780px;margin:14px auto 0}
+.sh{font-weight:700;font-size:14px;fill:#fff}.ss{font-size:12px;fill:#fff}.sl{font-size:12px;fill:#aab6d0}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+:root{--nav:#0b1020d9;--stage:#0e1527;--slbl:#aab6d0;--glow:#8b7cff33;--font:Inter,"Segoe UI",system-ui,Arial,sans-serif;--mono:"JetBrains Mono",ui-monospace,Consolas,monospace}
+@media(prefers-color-scheme:light){:root:not([data-theme=dark]){--bg:#f5f7fd;--panel:#fff;--panel2:#f1f3fc;--text:#141a33;--muted:#4d5878;--line:#d9dff0;--accent:#6a58f0;--accent2:#0b8f7e;--nav:#f5f7fdd9;--stage:#f8f9ff;--slbl:#4d5878;--glow:#6a58f033}}
+:root[data-theme=dark]{color-scheme:dark}:root[data-theme=light]{--bg:#f5f7fd;--panel:#fff;--panel2:#f1f3fc;--text:#141a33;--muted:#4d5878;--line:#d9dff0;--accent:#6a58f0;--accent2:#0b8f7e;--nav:#f5f7fdd9;--stage:#f8f9ff;--slbl:#4d5878;--glow:#6a58f033}
+body{font-family:var(--font);background:var(--bg);overflow-x:hidden}
+#bg{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+#bar{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--accent),var(--accent2));z-index:20}
+nav{background:var(--nav)}.navlinks a{position:relative;padding:4px 0;transition:color .2s}.navlinks a:after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--accent2);transition:width .3s}.navlinks a:hover:after,.navlinks a.on:after{width:100%}.navlinks a.on{color:var(--accent2)}
+#th{font:inherit;cursor:pointer;background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:999px;width:36px;height:36px}
+body::before{background:var(--nav)}
+.hero h1{background:linear-gradient(100deg,var(--text) 30%,var(--accent) 60%,var(--accent2));background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}.hero h1 span{color:inherit}
+@keyframes shine{to{background-position:200% center}}
+.typed{font-family:var(--mono);color:var(--accent2);font-size:1.05rem;min-height:1.8em;margin-bottom:6px}.typed:after{content:"";display:inline-block;width:2px;height:1.1em;background:var(--accent2);margin-left:3px;vertical-align:-3px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.hero>*{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}.hero>aside{animation-delay:.2s}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}}
+.hero-card{position:relative;animation:rise .9s .2s both,float 6s 1.2s ease-in-out infinite;background:linear-gradient(145deg,var(--panel2),var(--panel))}
+.hero-card:before{content:"";position:absolute;inset:-1px;border-radius:22px;padding:1px;background:conic-gradient(from var(--a,0deg),var(--accent),transparent 30%,var(--accent2),transparent 70%,var(--accent));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:spin 6s linear infinite}
+@property --a{syntax:"<angle>";inherits:false;initial-value:0deg}@keyframes spin{to{--a:360deg}}
+@keyframes float{50%{transform:translateY(-10px)}}
+.monogram{animation:pulse 3s ease-in-out infinite}@keyframes pulse{50%{box-shadow:0 0 0 12px var(--glow)}}
+.btn{transition:transform .25s,box-shadow .25s,background .25s}.btn.primary{box-shadow:0 8px 26px var(--glow)}.btn:hover{box-shadow:0 10px 30px var(--glow)}
+.marq{overflow:hidden;border-block:1px solid var(--line);padding:14px 0;mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}.marq div{display:flex;gap:14px;width:max-content;animation:mq 38s linear infinite}.marq:hover div{animation-play-state:paused}.marq span{font-family:var(--mono);font-size:.85rem;color:var(--muted);border:1px solid var(--line);background:var(--panel);padding:6px 14px;border-radius:999px;white-space:nowrap}
+@keyframes mq{to{transform:translateX(-50%)}}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding:48px 0}.stat{text-align:center;padding:22px 10px;border:1px solid var(--line);border-radius:16px;background:var(--panel)}.stat b{display:block;font-size:2.4rem;line-height:1.1;background:linear-gradient(135deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}.stat span{color:var(--muted);font-size:.88rem}
+.rv{opacity:0;transform:translateY(34px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}.rv.in{opacity:1;transform:none}
+.card{position:relative;overflow:hidden;transition:border-color .3s,box-shadow .3s,transform .3s}.card:after{content:"";position:absolute;inset:0;background:radial-gradient(260px circle at var(--mx,50%) var(--my,0%),var(--glow),transparent 70%);opacity:0;transition:opacity .3s;pointer-events:none}.card:hover{border-color:var(--accent);box-shadow:0 18px 50px var(--glow)}.card:hover:after{opacity:1}
+.project:hover,.skill:hover{transform:translateY(-6px)}
+.tag{transition:background .2s,color .2s,transform .2s}.tag:hover{background:var(--accent);color:#fff;transform:translateY(-2px)}
+.timeline{border-image:linear-gradient(var(--accent2),var(--accent),transparent) 1}.timeline .card:before{animation:ping 2.4s infinite}@keyframes ping{0%{box-shadow:0 0 0 5px var(--bg),0 0 0 5px var(--accent2)}100%{box-shadow:0 0 0 5px var(--bg),0 0 0 16px transparent}}
+.section-head h2{position:relative;display:inline-block}.section-head h2:after{content:"";position:absolute;left:0;bottom:-6px;height:3px;width:0;border-radius:3px;background:linear-gradient(90deg,var(--accent),var(--accent2));transition:width 1s .3s}.section-head.in h2:after{width:100%}
+.tabs button{transition:all .25s}.tabs button[aria-selected=true]{box-shadow:0 6px 20px var(--glow)}
+.stage{background:var(--stage)}.sl{fill:var(--slbl)}
+.stage svg>*{animation:pop .55s both;animation-delay:var(--sd,0s)}@keyframes pop{from{opacity:0;transform:translateY(8px)}}
+.stage svg line[marker-end],.stage svg path[marker-end]{stroke-dasharray:6 5;animation:flow .9s linear infinite,pop .55s both;animation-delay:0s,var(--sd,0s)}@keyframes flow{to{stroke-dashoffset:-11}}
+.contact-item{transition:transform .25s,border-color .25s,box-shadow .25s}a.contact-item:hover{transform:translateY(-4px);border-color:var(--accent2);box-shadow:0 12px 30px var(--glow)}
+#top{position:fixed;right:20px;bottom:calc(20px + env(safe-area-inset-bottom,0px));width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--panel);color:var(--text);cursor:pointer;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;font-size:1.1rem}#top.on{opacity:1;pointer-events:auto}#top:hover{transform:translateY(-3px)}
+@media(max-width:800px){.stats{grid-template-columns:1fr 1fr}.hero-card{animation:rise .9s .2s both}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}#bg{display:none}}
+:root{--disp:Sora,Inter,"Segoe UI",system-ui,sans-serif;--hand:Caveat,"Segoe Script",cursive}
+.hero h1,.section-head h2,.brand,.hero-card h3,.card h3,.stat b{font-family:var(--disp);letter-spacing:-.02em}
+.hero h1{font-weight:800;font-size:clamp(2.7rem,6.6vw,5rem);line-height:1.02;background-image:linear-gradient(100deg,var(--accent),var(--accent2),#ff6bb5,var(--accent));background-size:300% auto}
+.hero h1 .ln{display:block}
+.hero-card .monogram{color:#fff;font-family:var(--disp);font-weight:800;letter-spacing:-.03em;text-shadow:0 2px 10px #0004}
+.hero-card h3{font-size:1.25rem;font-weight:700}
+.section-head h2{font-weight:800;font-size:clamp(1.8rem,4vw,2.4rem)}
+
+.rb{position:fixed;right:14px;bottom:calc(10px + env(safe-area-inset-bottom,0px));z-index:30;display:flex;flex-direction:column;align-items:flex-end;pointer-events:none}
+.rb>*{pointer-events:auto}
+.rb-bub{position:relative;max-width:min(260px,72vw);margin:0 8px 10px 0;padding:11px 15px;background:var(--panel);color:var(--text);border:1px solid var(--accent);border-radius:16px 16px 4px 16px;font-size:.93rem;line-height:1.45;box-shadow:0 14px 36px var(--glow);opacity:0;transform:translateY(10px) scale(.9);transform-origin:bottom right;transition:opacity .35s,transform .35s}
+.rb-bub.on{opacity:1;transform:none}
+.rb-bub:after{content:"";position:absolute;right:46px;bottom:-8px;width:14px;height:14px;background:var(--panel);border-right:1px solid var(--accent);border-bottom:1px solid var(--accent);transform:rotate(45deg)}
+.rb-bub .cur:after{content:"";display:inline-block;width:2px;height:1em;background:var(--accent2);margin-left:2px;vertical-align:-2px;animation:blink 1s steps(1) infinite}
+.rb-btn{border:0;background:none;padding:0;cursor:pointer;width:104px;filter:drop-shadow(0 14px 18px #0005);animation:rbfloat 3.4s ease-in-out infinite;-webkit-tap-highlight-color:transparent}
+.rb-btn:hover{filter:drop-shadow(0 14px 24px var(--glow))}
+.rb-btn:focus-visible{outline:2px solid var(--accent2);outline-offset:4px;border-radius:16px}
+.rb-btn svg{display:block;width:100%;height:auto;overflow:visible}
+@keyframes rbfloat{50%{transform:translateY(-9px)}}
+.rb-arm{transform-origin:95px 87px;animation:rbidle 3.4s ease-in-out infinite}
+.rb-btn.wave .rb-arm{animation:rbwave .55s ease-in-out infinite alternate}
+@keyframes rbidle{50%{transform:rotate(5deg)}}
+@keyframes rbwave{from{transform:rotate(-125deg)}to{transform:rotate(-165deg)}}
+.rb-larm{transform-origin:25px 87px;animation:rbidle 3.4s ease-in-out infinite reverse}
+.rb-eye{transform-origin:center;transform-box:fill-box;animation:rbblink 4.5s infinite}
+@keyframes rbblink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+.rb-glow{animation:rbglow 2s ease-in-out infinite}@keyframes rbglow{50%{opacity:.55}}
+@media(max-width:560px){.rb-btn{width:84px}}
+@media(prefers-reduced-motion:reduce){.rb-btn,.rb-arm,.rb-larm,.rb-eye,.rb-glow{animation:none!important}}
+.tag{font-size:.82rem;font-weight:600;color:var(--text);background:color-mix(in srgb,var(--accent) 13%,transparent);border-color:color-mix(in srgb,var(--accent) 40%,transparent)}
+.card>*{position:relative;z-index:1}.card:after{z-index:0}
+.quick div{background:color-mix(in srgb,var(--accent) 9%,transparent);border:1px solid var(--line)}.quick span{color:var(--text);opacity:.85}
+.rb-eyes{transition:transform .12s}.rb-btn svg{transition:transform .3s cubic-bezier(.3,1.6,.5,1)}.rb-btn:hover svg{transform:rotate(-4deg) scale(1.08)}
+.rb-btn.hop svg{animation:rbhop .8s cubic-bezier(.3,.7,.4,1)}
+@keyframes rbhop{0%{transform:none}30%{transform:translateY(-46px) rotate(-10deg)}55%{transform:translateY(0) rotate(4deg)}72%{transform:translateY(-12px) rotate(-3deg)}100%{transform:none}}
+.rb-ant{animation:rbant 1.4s ease-in-out infinite}@keyframes rbant{50%{fill:#fff;opacity:.5}}
+.rb-fl{transform-origin:center;transform-box:fill-box;animation:rbfl .35s ease-in-out infinite alternate}@keyframes rbfl{from{transform:scaleY(.6);opacity:.5}to{transform:scaleY(1.2);opacity:.95}}
+.rb-btn.wave .rb-larm{animation-duration:.9s}
+@media(prefers-reduced-motion:reduce){.rb-ant,.rb-fl,.rb-btn.hop svg{animation:none!important}}
+
+.hero-card .mono-wrap{position:relative;width:88px;height:88px;margin-bottom:20px;filter:drop-shadow(0 10px 20px var(--glow))}
+.hero-card .mono-wrap .monogram{position:relative;isolation:isolate;width:88px;height:88px;margin:0;border-radius:0;clip-path:polygon(50% 0,93% 25%,93% 75%,50% 100%,7% 75%,7% 25%);background:conic-gradient(from var(--a),var(--accent),var(--accent2),#ff6bb5,var(--accent));box-shadow:none;animation:spin 5s linear infinite;color:#fff;font-size:1.65rem}
+.hero-card .mono-wrap .monogram:before{content:"";position:absolute;inset:4px;z-index:-1;clip-path:polygon(50% 0,93% 25%,93% 75%,50% 100%,7% 75%,7% 25%);background:linear-gradient(145deg,#232d5c,#0d1430)}
+.rb-btn{width:118px}
+.rb-ekg{stroke-dasharray:70;animation:rbekg 1.8s linear infinite}@keyframes rbekg{from{stroke-dashoffset:70}to{stroke-dashoffset:-70}}
+.rb-led{animation:rbglow 1.2s ease-in-out infinite}
+.rb-scan{animation:rbscan 2.6s ease-in-out infinite}@keyframes rbscan{0%{transform:translateX(0)}50%{transform:translateX(57px)}100%{transform:translateX(0)}}
+.rb-halo{animation:rbhalo 1.2s linear infinite}@keyframes rbhalo{to{stroke-dashoffset:-24}}
+.rb-orb{offset-path:path("M26 -2 A34 7 0 1 1 94 -2 A34 7 0 1 1 26 -2");offset-rotate:0deg;animation:rborb 3.2s linear infinite}@keyframes rborb{from{offset-distance:0%}to{offset-distance:100%}}
+.rb-ping{transform-origin:center;transform-box:fill-box;animation:rbping 1.8s ease-out infinite}@keyframes rbping{from{transform:scale(1);opacity:.9}to{transform:scale(3.2);opacity:0}}
+.rb-mouth{transform-origin:center;transform-box:fill-box}.rb-btn.talk .rb-mouth{animation:rbtalk .26s ease-in-out infinite alternate}@keyframes rbtalk{from{transform:scaleY(.4)}to{transform:scaleY(2.4) translateY(1px)}}
+.rb-btn.talk .rb-eyes{animation:rbnod .6s ease-in-out infinite alternate}@keyframes rbnod{to{transform:translateY(1.5px)}}
+@media(max-width:560px){.rb-btn{width:92px}}
+@media(prefers-reduced-motion:reduce){.rb-ekg,.rb-led,.rb-scan,.rb-halo,.rb-orb,.rb-ping,.rb-mouth,.rb-eyes,.hero-card .mono-wrap .monogram{animation:none!important}}
+</style>
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas><div id="bar"></div><button id="top" type="button" aria-label="Back to top">↑</button>
+<nav><div class="wrap"><a class="brand" href="#home">SP<span>.</span></a><div class="navlinks">
+<a href="#architecture">Architecture</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a>
+</div><button id="th" type="button" aria-label="Toggle theme">◐</button></div></nav>
+<main>
+<header class="wrap hero" id="home">
+<div><div class="eyebrow">Cloud · DevOps · Infrastructure</div>
+<h1><span class="ln">Shanmuga</span><span class="ln">Priya S.</span></h1>
+<div class="typed" id="typed"></div><p>AWS Certified Cloud Practitioner and DevOps Engineer with hands-on experience managing live production applications and staging environments, AWS cloud infrastructure, CI/CD automation, Docker, Jenkins, and Linux administration. Skilled in AWS, Terraform, Kubernetes, Git, and Nginx, with experience in production migrations, application deployments, database administration, infrastructure troubleshooting, and monitoring.</p>
+<div class="actions">
+<a class="btn primary" href="#projects">Explore projects ↓</a>
+<a class="btn" href="mailto:242shanmugapriya@gmail.com">Contact me</a>
+<a class="btn" href="https://github.com/242000Shan" target="_blank" rel="noopener">GitHub ↗</a>
+</div></div>
+<aside class="hero-card"><div class="mono-wrap"><div class="monogram">SP</div></div><h3>DevOps Engineer Intern</h3><p>Aryu Enterprises Private Limited · Jun 2026 – Dec 2026</p>
+<div class="quick"><div><strong>Cloud</strong><span>AWS infrastructure</span></div><div><strong>Delivery</strong><span>Jenkins & GitHub Actions</span></div><div><strong>Containers</strong><span>Docker & Kubernetes</span></div><div><strong>Systems</strong><span>Linux & Nginx</span></div></div>
+</aside>
+</header>
+<div class="marq" aria-hidden="true"><div><span>AWS</span><span>EC2</span><span>VPC</span><span>RDS</span><span>EKS</span><span>ALB</span><span>S3</span><span>CloudFront</span><span>Terraform</span><span>Kubernetes</span><span>Docker</span><span>Jenkins</span><span>GitHub Actions</span><span>GitLab</span><span>Kaniko</span><span>Nginx</span><span>Linux</span><span>Prometheus</span><span>CloudWatch</span><span>MongoDB</span><span>PostgreSQL</span><span>Redis</span><span>Python</span><span>Bash</span><span>AWS</span><span>EC2</span><span>VPC</span><span>RDS</span><span>EKS</span><span>ALB</span><span>S3</span><span>CloudFront</span><span>Terraform</span><span>Kubernetes</span><span>Docker</span><span>Jenkins</span><span>GitHub Actions</span><span>GitLab</span><span>Kaniko</span><span>Nginx</span><span>Linux</span><span>Prometheus</span><span>CloudWatch</span><span>MongoDB</span><span>PostgreSQL</span><span>Redis</span><span>Python</span><span>Bash</span></div></div>
+<div class="wrap stats">
+<div class="stat rv"><b data-n="4">0</b><span>Cloud projects</span></div>
+<div class="stat rv" style="--d:.1s"><b data-n="5">0</b><span>Architecture diagrams</span></div>
+<div class="stat rv" style="--d:.2s"><b data-n="30" data-s="+">0</b><span>Tools and services</span></div>
+<div class="stat rv" style="--d:.3s"><b data-n="1">0</b><span>AWS certification</span></div>
+</div>
+
+
+<section id="architecture"><div class="wrap"><div class="section-head"><div class="eyebrow">System design</div><h2>Architecture diagrams</h2><p>How each project is built, connected, and secured.</p></div>
+<div class="tabs" id="tabs" role="tablist" aria-label="Architecture diagrams"></div><figure class="stage" id="stage" role="tabpanel"></figure></div></section>
+
+<section id="about"><div class="wrap"><div class="section-head"><div class="eyebrow">Profile</div><h2>About me</h2></div>
+<p style="color:var(--muted);max-width:900px">I have hands-on experience managing live production applications and staging environments across Linux infrastructure and cloud platforms. My work includes production migrations, Linux VPS administration, Nginx reverse proxy and SSL/TLS configuration, Jenkins CI/CD automation, Docker deployments, database backup and restoration, and troubleshooting application performance and connectivity issues. I have also worked with security and API-testing tools in CI/staging validation workflows.</p>
+</div></section>
+
+<section id="experience"><div class="wrap"><div class="section-head"><div class="eyebrow">Career</div><h2>Experience</h2></div>
+<div class="timeline"><article class="card"><div class="meta">Jun 2026 – Dec 2026 · Six-month internship</div><h3>DevOps Engineer Intern · Aryu Enterprises Private Limited</h3>
+<ul class="bullets">
+<li>Managed live production and staging environments across Hostinger shared hosting, Hostinger VPS, and Linux infrastructure.</li>
+<li>Executed live production migrations from Hostinger shared hosting to shared hosting and from on-premise environments to Hostinger VPS, covering application files, databases, DNS, Nginx, SSL, and production validation.</li>
+<li>Configure and maintain Linux VPS infrastructure, Nginx reverse proxy, SSL/TLS, UFW firewall rules, systemd services, and application environments.</li>
+<li>Developed and maintained Jenkins CI/CD pipelines integrated with Git/GitHub to automate application builds, Docker image creation, container registry publishing, and deployment of containerized applications using Docker and Docker Compose across production and staging environments.</li>
+
+<li>Managed Uvicorn, Gunicorn, Redis, Celery, and PHP-FPM across Django, React.js, FastAPI, Node.js, and PHP applications; administered MongoDB, PostgreSQL, MySQL, and MariaDB.</li>
+<li>Performed database backups, restores, migrations, production-to-staging synchronization, and connectivity management using mongodump, pg_dump, pg_restore, and mysqldump.</li>
+<li>Troubleshot HTTP 404/500/502/504 errors, SSL/TLS, API failures, database and Redis connectivity, and application performance across Linux, Nginx, PHP-FPM, MariaDB, and Docker; performed resource monitoring, log analysis, controlled service maintenance, and post-maintenance validation.</li>
+<li>Worked with Trivy, Gitleaks, Newman, and Postman collections as part of CI/staging security and API-testing validation workflows.</li>
+</ul></article></div></div></section>
+
+<section id="projects"><div class="wrap"><div class="section-head"><div class="eyebrow">Selected work</div><h2>Projects</h2><p>Hands-on cloud infrastructure, containerization, and deployment automation.</p></div>
+<div class="grid">
+<article class="card project"><h3>MEAN CRUD Application — AWS EKS, Terraform & Jenkins CI/CD</h3><p>Deployed a full-stack MEAN application on Amazon EKS, with AWS infrastructure provisioned using Terraform.</p><ul class="bullets"><li>Built Jenkins CI/CD with GitLab webhooks and Kaniko for automated image builds, registry pushes, and Kubernetes deployments.</li><li>Implemented CloudWatch, Prometheus, and SNS monitoring and alerts for application and pipeline issues.</li></ul><div class="spacer"></div><div class="tags"><span class="tag">AWS EKS</span><span class="tag">Terraform</span><span class="tag">Jenkins</span><span class="tag">GitLab</span><span class="tag">Kaniko</span><span class="tag">MongoDB Atlas</span></div></article>
+<article class="card project"><h3>Full Stack Docker CI/CD Application</h3><p>Containerized a Node.js, Express.js, and MongoDB application and deployed it on AWS EC2 Ubuntu.</p><ul class="bullets"><li>Used Docker Compose for the multi-container application.</li><li>Built GitHub Actions CI/CD automation to build, test, publish Docker images to Docker Hub, and deploy on Git pushes.</li><li>Configured security groups, environment variables, and Docker services.</li></ul><div class="spacer"></div><div class="tags"><span class="tag">Docker</span><span class="tag">Docker Compose</span><span class="tag">GitHub Actions</span><span class="tag">AWS EC2</span><span class="tag">MongoDB</span></div></article>
+<article class="card project"><h3>AWS Two-Tier Architecture</h3><p>Designed a two-tier AWS architecture with an EC2 web server in a public subnet and Amazon RDS MySQL in a private subnet.</p><ul class="bullets"><li>Configured VPC, public/private subnets, route tables, Internet Gateway, and security groups.</li><li>Validated EC2-to-RDS connectivity while keeping the database non-public.</li></ul><div class="spacer"></div><div class="tags"><span class="tag">EC2</span><span class="tag">RDS MySQL</span><span class="tag">VPC</span><span class="tag">Linux</span><span class="tag">Apache</span><span class="tag">PHP</span></div></article>
+<article class="card project"><h3>Application Load Balancer Implementation</h3><p>Configured an AWS Application Load Balancer to distribute HTTP/HTTPS traffic across multiple EC2 instances.</p><ul class="bullets"><li>Implemented target groups, path-based routing, and health checks.</li><li>Tested unhealthy-target removal and traffic rerouting during instance failure simulations.</li><li>Monitored instance health and request metrics using CloudWatch.</li></ul><div class="spacer"></div><div class="tags"><span class="tag">AWS ALB</span><span class="tag">EC2</span><span class="tag">Target Groups</span><span class="tag">CloudWatch</span></div></article>
+</div>
+
+</div></section>
+
+<section id="skills"><div class="wrap"><div class="section-head"><div class="eyebrow">Toolkit</div><h2>Technical skills</h2></div>
+<div class="skills">
+<div class="card skill"><h3>Cloud & Infrastructure</h3><p>AWS EC2, VPC, S3, RDS, EBS, EFS, ALB, EKS, CloudFront, IAM, KMS, CloudWatch, SNS; Hostinger VPS.</p></div>
+<div class="card skill"><h3>DevOps & CI/CD</h3><p>Docker, Docker Compose, Jenkins, GitHub Actions, GitLab, Git, GitHub, Docker Hub, CI/CD pipelines.</p></div>
+<div class="card skill"><h3>Servers & Systems</h3><p>Linux/Ubuntu, Nginx, Uvicorn, Gunicorn, PHP-FPM, systemd, SSH, UFW, SSL/TLS, Let’s Encrypt, DNS.</p></div>
+<div class="card skill"><h3>IaC & Orchestration</h3><p>Terraform, Kubernetes, Amazon EKS.</p></div>
+<div class="card skill"><h3>Databases & Queues</h3><p>MongoDB, MongoDB Atlas, PostgreSQL, MySQL, MariaDB, DynamoDB, Redis.</p></div>
+<div class="card skill"><h3>Monitoring, Security & Networking</h3><p>CloudWatch, Prometheus, Trivy, Gitleaks, IAM, Security Groups, KMS, Linux logs, VPC, CIDR, routing, DNS, TCP/IP, HTTP/HTTPS, reverse proxy, load balancing.</p></div>
+<div class="card skill"><h3>Application technologies</h3><p>Django, React, FastAPI, Node.js, Express.js, PHP.</p></div>
+<div class="card skill"><h3>Scripting & Configuration</h3><p>Bash, AWS CLI, Python, JSON, YAML.</p></div>
+</div></div></section>
+
+<section id="education"><div class="wrap"><div class="section-head"><div class="eyebrow">Credentials</div><h2>Education & certification</h2></div>
+<div class="grid">
+<div class="card"><h3>AWS Certified Cloud Practitioner</h3><p>Amazon Web Services (AWS) · CLF-C02 · January 2026</p><a class="link" href="https://www.credly.com/users/shanmuga-priya-s.19721cd8" target="_blank" rel="noopener">Credly profile ↗</a></div>
+<div class="card"><h3>Master of Science — Physics</h3><p>Meenakshi College for Women · 2023–2025 · GPA: 74.88%</p><p>Research project at University of Madras (2024–2025): Exploring manganese molybdate at different atmospheres as electrode materials for supercapacitor application. Synthesised and characterised manganese molybdate nanomaterials, analysed electrochemical performance across atmospheric conditions, and applied systematic data collection, analysis, and interpretation to evaluate electrode performance.</p></div>
+<div class="card"><h3>Bachelor of Science — Physics</h3><p>SDNB Vaishnav College for Women · 2018–2021 · GPA: 83.72%</p></div>
+<div class="card"><h3>Professional strengths</h3><p>Problem solving · Analytical thinking · Team collaboration · Quick learning · Attention to detail · Time management · Effective communication</p></div>
+</div></div></section>
+
+<section id="contact"><div class="wrap"><div class="section-head"><div class="eyebrow">Get in touch</div><h2>Contact</h2><p>Open to connecting about cloud infrastructure, DevOps, and deployment engineering opportunities.</p></div>
+<div class="contact-grid">
+<a class="contact-item" href="mailto:242shanmugapriya@gmail.com"><small>Email</small><strong>242shanmugapriya@gmail.com</strong></a>
+<a class="contact-item" href="tel:+919345947349"><small>Phone</small><strong>+91 93459 47349</strong></a>
+<a class="contact-item" href="https://www.linkedin.com/in/shanmuga-priya-s-43a8603a6" target="_blank" rel="noopener"><small>LinkedIn</small><strong>linkedin.com/in/shanmuga-priya-s-43a8603a6 ↗</strong></a>
+<a class="contact-item" href="https://github.com/242000Shan" target="_blank" rel="noopener"><small>GitHub</small><strong>github.com/242000Shan ↗</strong></a>
+<a class="contact-item" href="https://gitlab.com/242000Shan" target="_blank" rel="noopener"><small>GitLab</small><strong>gitlab.com/242000Shan ↗</strong></a>
+<div class="contact-item"><small>Location</small><strong>Chennai, Tamil Nadu, India</strong></div>
+</div></div></section>
+</main>
+<footer><div class="wrap">© 2026 Shanmuga Priya S · Cloud & DevOps Portfolio</div></footer>
+
+<script>
+(function(){
+const C={n:'#232F3E',p:'#8C4FFF',g:'#3F8624',o:'#ED7100',b:'#147EBA',t:'#00A4A6',k:'#E7157B',r:'#DD344C',d:'#2496ED',m:'#00684A',e:'#E6522C',j:'#335061',f:'#1976D2',y:'#3C873A',x:'#5C4EE5',a:'#E24329',s:'#57606A',h:'#24292F',w:'#2088FF',u:'#2E5AAC',v:'#5A6B7B'},G='#8A94A6';
+const tx=(x,y,s,a,c)=>`<text class="${c||'sl'}" x="${x}" y="${y}" text-anchor="${a||'start'}" dominant-baseline="central">${s}</text>`;
+const mk=(c,d,bo)=>{const k=C[c]?c:'g';return ` stroke="${k=='g'?G:C[k]}" stroke-width="1.5"${d?' stroke-dasharray="5 4"':''}`+(bo==2?'':` marker-end="url(#m${k})"`)+(bo==1?` marker-start="url(#m${k})"`:'')};
+const R={
+Z:(x,y,w,h,c)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="6" fill="${C[c]}"/>`,
+B:(x,y,w,h,c,t,s)=>{const cx=x+w/2;let o=R.Z(x,y,w,h,c);if(!s)return o+tx(cx,y+h/2,t,'middle','sh');const L=s.split('|');if(L.length>1){o+=tx(cx,y+16,t,'middle','sh');L.forEach((l,i)=>o+=tx(cx,y+33+i*17,l,'middle','ss'));return o}return o+tx(cx,y+h*.31,t,'middle','sh')+tx(cx,y+h*.69,s,'middle','ss')},
+C:(x,y,w,h,c,l,r,lx)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="12" fill="${C[c]}" fill-opacity=".08" stroke="${C[c]}" stroke-width="1.5"/><rect x="${x}" y="${y}" width="${w}" height="30" rx="12" fill="${C[c]}"/><rect x="${x}" y="${y+16}" width="${w}" height="14" fill="${C[c]}"/>`+tx(lx||x+20,y+15,l,lx?'middle':'start','sh')+(r?tx(x+w-20,y+15,r,'end','ss'):''),
+U:(x,y,w,h,c,t,s)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="8" fill="${C[c]}" fill-opacity=".14" stroke="${C[c]}" stroke-width="1.5"/>`+tx(x+20,y+22,t,'start','sh')+tx(x+20,y+40,s),
+D:(x,y,w,h,c,l,bt)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="6" fill="none" stroke="${C[c]}" stroke-width="1.5" stroke-dasharray="6 4"/><text class="sl" style="fill:${c=='r'?'#F0788A':C[c]}" x="${bt?x+12:x+16}" y="${bt?y+h-12:y+16}" dominant-baseline="central">${l}</text>`,
+A:(a,b,c,d,e,f,g)=>`<line x1="${a}" y1="${b}" x2="${c}" y2="${d}"${mk(e,f,g)}/>`,
+P:(d,c,da,nm)=>`<path d="${d}" fill="none"${mk(c,da,nm?2:0)}/>`,
+T:tx};
+const D=[
+{n:'MEAN on EKS',h:612,c:'MEAN application on AWS: CloudFront serves the Angular build from S3 and sends API traffic to an ALB, which routes to frontend and backend pods on Amazon EKS. The backend uses MongoDB Atlas, Jenkins keeps its data on EFS, Prometheus scrapes the backend, and Terraform provisions it all.',i:[
+['B',240,20,200,44,'n','Users'],['A',340,64,340,94],['B',240,96,200,44,'p','Amazon CloudFront'],
+['P','M290 140 L290 164 L145 164 L145 188'],['T',158,152,'Static files'],['P','M390 140 L390 164 L535 164 L535 188'],['T',402,152,'API requests'],
+['B',40,190,210,56,'g','Amazon S3','Angular frontend files'],['B',430,190,210,56,'p','Load Balancer (ALB)','Routes to EKS services'],
+['C',40,290,600,122,'o','Amazon EKS cluster','Namespace: dev',410],
+['P','M535 246 L535 268 L121 268 L121 334'],['A',267,268,267,334],['T',300,256,'Ingress'],
+['B',61,336,120,56,'f','Frontend pods','Angular'],['B',207,336,120,56,'y','Backend pods','Node.js, Express'],['B',353,336,120,56,'e','Prometheus','Scrapes /metrics'],['B',499,336,120,56,'j','Jenkins pod','CI/CD, Kaniko'],
+['A',351,364,329,364],['A',267,394,267,448],['T',279,430,'Database queries'],['A',559,394,559,448],['T',547,430,'CSI driver + PVC','end'],
+['B',207,450,120,52,'m','MongoDB Atlas','Managed database'],['B',499,450,120,52,'g','Amazon EFS','Jenkins home'],
+['B',40,530,600,62,'x','Terraform','Provisions VPC, EKS, S3, CloudFront, EFS, SNS, CloudWatch|Remote state in S3 with native lockfile locking']]},
+{n:'CI/CD and monitoring',h:640,c:'A GitLab webhook triggers the Jenkins pipeline on EKS: checkout, dependency install, npm audit, frontend build, Kaniko image builds, Docker Hub push, rolling deploy, and health check. Pipeline failures and CloudWatch alarms notify by email through SNS, and Prometheus scrapes backend metrics.',i:[
+['B',40,20,150,44,'n','Developer'],['B',265,20,150,44,'a','GitLab repo'],['A',190,38,263,38],['T',227,54,'git push','middle'],['A',340,64,340,98],['T',352,82,'Webhook'],
+['C',40,100,600,180,'s','Jenkins pipeline','Runs on EKS, builds with Kaniko'],
+['B',61,146,120,46,'b','Checkout','From GitLab'],['B',207,146,120,46,'b','Install deps','Backend, frontend'],['B',353,146,120,46,'b','Security scan','npm audit'],['B',499,146,120,46,'b','Build frontend','Production build'],
+['B',499,216,120,46,'d','Build images','Kaniko, 2 images'],['B',353,216,120,46,'d','Push images','To Docker Hub'],['B',207,216,120,46,'o','Deploy','Rolling update'],['B',61,216,120,46,'o','Health check','Rollout status'],
+['A',181,169,205,169],['A',327,169,351,169],['A',473,169,497,169],['A',559,192,559,214],['A',497,239,475,239],['A',351,239,329,239],['A',205,239,183,239],
+['A',267,264,267,318],['T',279,300,'Deploy'],['A',413,264,413,318],['T',425,300,'Push'],
+['B',140,320,190,56,'o','Amazon EKS','Frontend and backend pods'],['B',400,320,160,56,'d','Docker Hub','Image registry'],['A',398,352,332,352],['T',365,338,'Pull images','middle'],
+['C',40,420,600,200,'j','Monitoring and alerting'],
+['B',61,466,150,56,'k','CloudWatch','3 alarms'],['B',265,466,150,56,'k','Amazon SNS','Notification topic'],['B',469,466,150,56,'v','Email','Alerts to inbox'],['A',213,494,263,494],['A',417,494,467,494],
+['B',61,548,150,56,'e','Prometheus','Backend /metrics'],['B',265,548,150,56,'e','Dashboard','Port-forward 9090'],['A',213,576,263,576],
+['P','M100 282 L100 402 L340 402 L340 464','k',1],['T',112,390,'Failure alert']]},
+{n:'Docker CI/CD',h:460,c:'A push to main starts GitHub Actions, which builds images, pushes them to DockerHub, and deploys over SSH to an EC2 instance. Docker Compose runs the frontend, Node.js backend, and MongoDB containers.',i:[
+['C',40,20,600,120,'s','CI/CD pipeline','Triggered on push to main'],
+['B',61,66,120,56,'h','Developer','git push to main'],['B',207,66,120,56,'h','GitHub repo','main branch'],['B',353,66,120,56,'w','GitHub Actions','Build and push'],['B',499,66,120,56,'d','DockerHub','Image registry'],
+['A',181,94,205,94],['A',327,94,351,94],['A',473,94,497,94],['A',413,142,413,188],['T',401,165,'SSH deploy','end'],['A',559,142,559,188],['T',547,165,'Pull images','end'],
+['C',40,190,600,172,'o','AWS EC2 instance','Ubuntu, Docker, Docker Compose'],['D',55,236,570,110,'d','docker-compose network'],
+['B',75,274,150,56,'p','Frontend','HTML, JS, port 80'],['B',265,274,150,56,'y','Backend API','Node.js, Express'],['B',455,274,150,56,'m','MongoDB','Stores user data'],
+['A',227,302,263,302,0,0,1],['A',417,302,453,302,0,0,1],['A',150,398,150,332],['T',164,380,'HTTP 80'],['B',75,400,150,44,'n','Users (browser)']]},
+{n:'Two-tier AWS',h:680,c:'A custom VPC (10.0.0.0/16) with an EC2 web server in a public subnet and Amazon RDS MySQL in a private subnet. The database accepts MySQL traffic only from the web server security group.',i:[
+['B',240,20,200,44,'n','Internet users'],['A',340,64,340,94],['B',240,96,200,44,'p','Internet gateway'],
+['C',40,170,600,490,'p','Custom VPC','CIDR 10.0.0.0/16'],
+['U',70,225,540,170,'g','Public subnet','Route: 0.0.0.0/0 to IGW'],['U',70,460,540,170,'b','Private subnet','Local route only, no internet'],
+['D',150,285,380,95,'r','Web security group'],['D',150,520,380,95,'r','Database security group'],
+['B',190,316,300,52,'o','EC2 web server','Apache, PHP, Amazon Linux 2'],['B',190,551,300,52,'u','Amazon RDS MySQL','Public access disabled'],
+['A',340,140,340,283],['T',352,160,'HTTP 80'],['A',340,381,340,518],['T',352,428,'MySQL 3306']]},
+{n:'Load balancer',h:510,c:'An Application Load Balancer forwards HTTP traffic to four target groups. T1 to T3 each map to one EC2 instance, T4 spreads load across all three, and CloudWatch tracks target health, CPU, and request count.',i:[
+['B',40,20,130,44,'n','Internet users'],['A',105,64,105,98],['T',117,82,'HTTP 80'],
+['D',28,88,154,324,'r','ALB security group',1],['D',435,174,150,238,'r','EC2 security group',1],
+['Z',40,100,130,282,'p'],['T',105,200,'Application','middle','sh'],['T',105,218,'Load Balancer','middle','sh'],['T',105,250,'Listener: HTTP 80','middle','ss'],['T',105,268,'Path-based rules','middle','ss'],['T',105,286,'Health checks','middle','ss'],
+['A',172,126,228,126],['A',172,216,228,216],['A',172,286,228,286],['A',172,356,228,356],
+['B',230,100,140,52,'t','Target group T4','All three servers'],['B',230,190,140,52,'b','Target group T1','Routes to M1'],['B',230,260,140,52,'b','Target group T2','Routes to M2'],['B',230,330,140,52,'b','Target group T3','Routes to M3'],
+['A',372,216,448,216],['A',372,286,448,286],['A',372,356,448,356],
+['P','M372 126 L600 126 L600 356','t',1,1],['T',385,112,'Spread across M1, M2, M3'],['A',600,216,574,216,'t'],['A',600,286,574,286,'t'],['A',600,356,574,356,'t'],
+['B',450,190,120,52,'o','EC2 M1','Apache, 2 sites'],['B',450,260,120,52,'o','EC2 M2','Apache, 2 sites'],['B',450,330,120,52,'o','EC2 M3','Apache, 2 sites'],
+['A',162,384,162,438,'k',1],['A',510,414,510,438,'k',1],['B',40,440,600,52,'k','Amazon CloudWatch','Target health, CPU utilization, request count']]}
+];
+const mks=['g','t','k'].map(k=>`<marker id="m${k}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="${k=='g'?G:C[k]}" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker>`).join('');
+const tabs=document.getElementById('tabs'),stage=document.getElementById('stage');
+function show(i){[...tabs.children].forEach((b,j)=>b.setAttribute('aria-selected',j==i));const d=D[i];
+stage.innerHTML=`<svg viewBox="0 0 680 ${d.h}" role="img" aria-label="${d.n} architecture diagram"><defs>${mks}</defs>${d.i.map(a=>R[a[0]](...a.slice(1))).join('')}</svg><figcaption>${d.c}</figcaption>`}
+D.forEach((d,i)=>{const b=document.createElement('button');b.type='button';b.setAttribute('role','tab');b.textContent=d.n;b.onclick=()=>show(i);tabs.appendChild(b)});
+show(0);
+})();
+</script>
+
+<script>
+(function(){
+const $=(q,e=document)=>e.querySelector(q),$$=(q,e=document)=>[...e.querySelectorAll(q)];
+const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const root=document.documentElement;
+try{const t=localStorage.getItem('sp-theme');if(t)root.dataset.theme=t}catch(e){}
+$('#th').onclick=()=>{const l=getComputedStyle(root).getPropertyValue('--bg').trim()=='#f5f7fd';const n=l?'dark':'light';root.dataset.theme=n;try{localStorage.setItem('sp-theme',n)}catch(e){}};
+/* typing */
+const ph=['AWS Certified Cloud Practitioner','DevOps Engineer Intern','Docker · Jenkins · Terraform','Kubernetes on Amazon EKS'],ty=$('#typed');
+if(rm)ty.textContent=ph[0];else{let i=0,j=0,del=false;(function tick(){const w=ph[i];ty.textContent=w.slice(0,j);if(!del&&j==w.length){del=true;return setTimeout(tick,1600)}if(del&&j==0){del=false;i=(i+1)%ph.length}j+=del?-1:1;setTimeout(tick,del?28:70)})()}
+/* reveal */
+$$('.section-head,.card,.contact-item,.timeline,.tabs,.stage').forEach((e,i)=>{e.classList.add('rv');if(e.matches('.grid>*,.skills>*,.contact-grid>*')){e.style.setProperty('--d',(Array.from(e.parentNode.children).indexOf(e)%4*.08)+'s')}});
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);const b=$('b[data-n]',x.target);if(b)count(b)}}),{threshold:.15});
+$$('.rv').forEach(e=>io.observe(e));
+function count(b){const n=+b.dataset.n,sfx=b.dataset.s||'';if(rm){b.textContent=n+sfx;return}const t0=performance.now();(function f(t){const p=Math.min(1,(t-t0)/1400);b.textContent=Math.round(n*(1-Math.pow(1-p,3)))+(p==1?sfx:'');if(p<1)requestAnimationFrame(f)})(t0)}
+/* card glow */
+document.addEventListener('pointermove',e=>{const c=e.target.closest&&e.target.closest('.card');if(c){const r=c.getBoundingClientRect();c.style.setProperty('--mx',e.clientX-r.left+'px');c.style.setProperty('--my',e.clientY-r.top+'px')}});
+/* diagram stagger */
+const st=$('#stage');new MutationObserver(()=>{$$('svg>*',st).forEach((e,i)=>e.style.setProperty('--sd',Math.min(i*.025,1.4)+'s'))}).observe(st,{childList:true});
+/* scroll: progress, active link, top */
+const links=$$('.navlinks a'),secs=links.map(a=>$(a.getAttribute('href'))),bar=$('#bar'),top=$('#top');
+function onS(){const h=root.scrollHeight-innerHeight;bar.style.width=(h>0?scrollY/h*100:0)+'%';top.classList.toggle('on',scrollY>600);let k=-1;secs.forEach((s,i)=>{if(s&&s.getBoundingClientRect().top<innerHeight*.4)k=i});links.forEach((a,i)=>a.classList.toggle('on',i==k))}
+addEventListener('scroll',onS,{passive:true});onS();top.onclick=()=>scrollTo({top:0,behavior:rm?'auto':'smooth'});
+/* particle network */
+if(!rm){const cv=$('#bg'),x=cv.getContext('2d');let W,H,P=[],mx=-999,my=-999;
+function rs(){W=cv.width=innerWidth;H=cv.height=innerHeight;P=Array.from({length:Math.min(70,W/18|0)},()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.4,vy:(Math.random()-.5)*.4}))}
+rs();addEventListener('resize',rs);addEventListener('pointermove',e=>{mx=e.clientX;my=e.clientY});
+(function d(){x.clearRect(0,0,W,H);const cs=getComputedStyle(root),a=cs.getPropertyValue('--accent').trim()||'#8b7cff';x.fillStyle=a;x.strokeStyle=a;
+P.forEach((p,i)=>{p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;x.globalAlpha=.5;x.beginPath();x.arc(p.x,p.y,1.6,0,7);x.fill();
+for(let j=i+1;j<P.length;j++){const q=P[j],dd=Math.hypot(p.x-q.x,p.y-q.y);if(dd<130){x.globalAlpha=(1-dd/130)*.22;x.beginPath();x.moveTo(p.x,p.y);x.lineTo(q.x,q.y);x.stroke()}}
+const dm=Math.hypot(p.x-mx,p.y-my);if(dm<160){x.globalAlpha=(1-dm/160)*.4;x.beginPath();x.moveTo(p.x,p.y);x.lineTo(mx,my);x.stroke()}});requestAnimationFrame(d)})()}
+})();
+</script>
+<script>
+(function(){
+const rm=matchMedia('(prefers-reduced-motion:reduce)').matches,hr=new Date().getHours();
+const g=hr<12?'Good morning':hr<17?'Good afternoon':'Good evening';
+const box=document.createElement('div');box.className='rb';
+box.innerHTML='<div class="rb-bub" id="rbb" role="status" aria-live="polite"></div><button class="rb-btn" id="rbt" type="button" aria-label="Greeting robot. Click to say hi">'+`<svg viewBox="0 0 120 200" aria-hidden="true"><defs><linearGradient id="rw" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#c9d5e6"/></linearGradient><linearGradient id="rv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#143e7a"/><stop offset="1" stop-color="#050f22"/></linearGradient><linearGradient id="rf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfeaff"/><stop offset="1" stop-color="#2f8cff" stop-opacity="0"/></linearGradient><clipPath id="rc"><rect x="29" y="16" width="62" height="36" rx="18"/></clipPath><filter id="rg" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="2.6"/></filter></defs><ellipse cx="60" cy="197" rx="24" ry="4" fill="#0004"/><path class="rb-fl" d="M50 154 L70 154 L64 190 Q60 196 56 190Z" fill="url(#rf)"/><path d="M36 78 Q60 70 84 78 Q91 112 78 146 Q60 158 42 146 Q29 112 36 78Z" fill="url(#rw)"/><path d="M40 138 Q60 150 80 138" fill="none" stroke="#2f8cff" stroke-width="3" stroke-linecap="round"/><rect x="43" y="90" width="34" height="28" rx="9" fill="#06182f" stroke="#2f8cff" stroke-width="2"/><path class="rb-ekg" d="M47 105 L54 105 L57 96 L62 114 L65 102 L68 105 L73 105" fill="none" stroke="#5fd4ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><g fill="#5fd4ff"><circle class="rb-led" cx="50" cy="127" r="2"/><circle class="rb-led" cx="60" cy="127" r="2" style="animation-delay:.3s"/><circle class="rb-led" cx="70" cy="127" r="2" style="animation-delay:.6s"/></g><g class="rb-larm"><rect x="19" y="88" width="12" height="30" rx="6" fill="url(#rw)"/><circle cx="25" cy="124" r="8" fill="#e4ebf6" stroke="#2f8cff" stroke-width="2.5"/></g><g class="rb-arm"><rect x="89" y="88" width="12" height="30" rx="6" fill="url(#rw)"/><circle cx="95" cy="124" r="8" fill="#e4ebf6" stroke="#2f8cff" stroke-width="2.5"/></g><circle cx="29" cy="85" r="9" fill="#e4ebf6" stroke="#2f8cff" stroke-width="3"/><circle cx="91" cy="85" r="9" fill="#e4ebf6" stroke="#2f8cff" stroke-width="3"/><rect x="53" y="62" width="14" height="14" rx="4" fill="#41536f"/><line x1="60" y1="5" x2="60" y2="-8" stroke="#9fb0c8" stroke-width="3" stroke-linecap="round"/><circle class="rb-ping" cx="60" cy="-11" r="5" fill="none" stroke="#5fd4ff" stroke-width="1.5"/><circle class="rb-ant" cx="60" cy="-11" r="5" fill="#3aa0ff"/><ellipse class="rb-halo" cx="60" cy="-2" rx="34" ry="7" fill="none" stroke="#5fd4ff" stroke-width="1.5" stroke-dasharray="7 5" opacity=".8"/><circle class="rb-orb" r="3" fill="#bfeaff"/><rect x="12" y="26" width="10" height="24" rx="5" fill="#2f8cff"/><rect x="98" y="26" width="10" height="24" rx="5" fill="#2f8cff"/><rect x="21" y="3" width="78" height="62" rx="31" fill="url(#rw)"/><rect x="29" y="16" width="62" height="36" rx="18" fill="url(#rv)" stroke="#2f8cff" stroke-width="2"/><g clip-path="url(#rc)"><rect class="rb-scan" x="29" y="16" width="5" height="36" fill="#5fd4ff" opacity=".4"/></g><g class="rb-eyes" fill="#5fd4ff"><ellipse class="rb-eye" cx="45" cy="33" rx="6" ry="7.5"/><ellipse class="rb-eye" cx="75" cy="33" rx="6" ry="7.5"/></g><path class="rb-mouth" d="M52 44 Q60 49 68 44" fill="none" stroke="#5fd4ff" stroke-width="2.4" stroke-linecap="round"/><ellipse cx="42" cy="12" rx="13" ry="3" fill="#fff" opacity=".6" transform="rotate(-10 42 12)"/></svg>`+'</button>';
+document.body.appendChild(box);
+const bub=document.getElementById('rbb'),btn=document.getElementById('rbt');
+const T=[()=>g+'! \ud83d\udc4b Welcome to my portfolio.',()=>'I\u2019m Pixel, Shanmuga Priya\u2019s robot assistant.',()=>'Scroll down to explore her cloud and DevOps projects \u2601\ufe0f'];
+const R=['Hi again! \ud83d\udc4b Thanks for stopping by.','Hello! \ud83e\udd16 Have a look at the architecture diagrams.','Hey there! \ud83d\ude80 Priya would love to connect.'];
+let run=0,tm=[];
+const later=(f,ms)=>tm.push(setTimeout(f,ms));
+function type(txt,done){let i=0;bub.innerHTML='<span class="cur"></span>';const sp=bub.firstChild;if(rm){sp.textContent=txt;sp.className='';return later(done,1900)}(function n(){sp.textContent=txt.slice(0,i++);if(i<=txt.length)later(n,32);else{sp.className='';later(done,1800)}})()}
+function say(lines){tm.forEach(clearTimeout);tm=[];const id=++run;btn.classList.add('wave','talk');bub.classList.add('on');let k=0;
+(function next(){if(id!=run)return;if(k>=lines.length){bub.classList.remove('on');btn.classList.remove('wave','talk');return}type(lines[k++],next);if(k==2)btn.classList.remove('wave')})()}
+later(()=>say(T.map(f=>f())),1200);
+const ey=box.querySelector('.rb-eyes');
+if(!rm)addEventListener('pointermove',e=>{const r=btn.getBoundingClientRect(),dx=e.clientX-(r.left+r.width/2),dy=e.clientY-(r.top+r.height*.25),d=Math.hypot(dx,dy)||1,k=Math.min(1,d/300);ey.style.transform='translate('+dx/d*4*k+'px,'+dy/d*3*k+'px)'},{passive:true});
+const S={architecture:'Pick a tab to see each system diagram 📊',about:'That is the story so far 👩‍💻',experience:'Real production experience right here 🛠️',projects:'Four hands-on cloud projects 🚀',skills:'Look at that toolkit! 🧰',education:'AWS certified! 🏅',contact:'Say hi to Priya, she replies 📬'},seen={};
+const so=new IntersectionObserver(es=>es.forEach(x=>{const id=x.target.id;if(x.isIntersecting&&!seen[id]&&run&&!bub.classList.contains('on')&&scrollY>400){seen[id]=1;say([S[id]])}}),{threshold:.35});
+Object.keys(S).forEach(id=>{const e=document.getElementById(id);e&&so.observe(e)});
+setInterval(()=>{if(!rm&&!document.hidden&&!bub.classList.contains('on')){btn.classList.add('wave');setTimeout(()=>btn.classList.remove('wave'),2400)}},22000);
+btn.onclick=()=>{btn.classList.remove('hop');void btn.offsetWidth;btn.classList.add('hop');setTimeout(()=>btn.classList.remove('hop'),850);say([R[Math.floor(Math.random()*R.length)]])};
+})();
+</script>
+</body></html>
